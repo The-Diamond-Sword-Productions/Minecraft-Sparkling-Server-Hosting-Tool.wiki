@@ -13,6 +13,14 @@ To stop the server, just click again on the button, which is now saying "Stop Se
 For now, this server hosting tool only hosts a local minecraft server, which means only YOU can access the server. However, if you want to make it avalaible to everyone; you need to Port Forward, which can be complicated; if you want to Port Forward, you can look up on YouTube for "How to Port Forward". Easier; you can use nGrok to make your minecraft server available  to everyone: https://ngrok.com/ . Here is a YouTube tutorial on "How to host a minecraft server from your PC with nGrok": https://www.youtube.com/watch?v=dC-hecmyxr4 . For now, there are not any specific tutorials for this tool, since this project is still at its beginning, and we are working on improving it. But, CassioTDS, the other dev might do a Tutorial about this tool
  on his YouTube channel in the future, so, go subscribe to him, and here is the link to his channel: https://www.youtube.com/channel/UCsGqbyA8Jz5Cv449TJ3ESfw .
 
+## Making a whitelist
+For now, you CANNOT edit your server whitelist from the tool. We plan on making a graphic editor for this, to be way easier. To edit your server whiteList, simply go to your server path, and open the "whitelist.json" folder. If you can't find it, make sure you have run this specific server at least ONCE. Every line on this file is a whitlisted player. For exemple:
+||whitelist.json||
+SparklingIsGood
+CassioTDS
+------------------
+This is a whitelist which only lets SparklingIsGood and CassioTDS access the server.
+
 ## Troubleshooting
 ### Q: "A black window opens and closes very fast when I try running the Run.bat file... What do I do?"
 A: To fix this, or to debug this, please open the application again and go to settings, go to the "Debug" section, and check the "pause on exception" checkbox. Then remove all the contents from your folder and reinstall it.
