@@ -20,7 +20,7 @@ For now, you CANNOT edit your server whitelist from the tool. We plan on making 
 ### SparklingIsGood
 ### CassioTDS
 -------------------
-This is a whitelist which only lets SparklingIsGood and CassioTDS access the server.
+This is a whitelist which only lets SparklingIsGood and CassioTDS access the server. **Make sure to whitelist yourself**
 
 ## Plugins
 For now, plugins can't be installed from the tool. You need to go in your server file, go to plugins, and here you will be able to drag and drop plugins in here.
