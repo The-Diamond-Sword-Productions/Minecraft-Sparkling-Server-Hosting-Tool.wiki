@@ -22,7 +22,7 @@ For now, you CANNOT edit your server whitelist from the tool. We plan on making 
 This is a whitelist which only lets SparklingIsGood and CassioTDS access the server. **Make sure to whitelist yourself**
 
 ## Plugins
-Click on the "Open Server Plugins File" button, and drag and drop your plugins in there. **make sure your server is a Spigot server to install plugins**
+Click on the "Open Server Plugins File" button, and drag and drop your plugins in there. **Make sure your server is a Spigot server to install plugins**
 
 ## Troubleshooting
 ### Q: "A black window opens and closes very fast when I try running the Run.bat file... What do I do?"
