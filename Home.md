@@ -10,8 +10,7 @@ it's the server console.
 To stop the server, just click again on the button, which is now saying "Stop Server". Once clicked the server will save and close itself.
 
 ## Making the server available for your friends
-For now, this server hosting tool only hosts a local minecraft server, which means only YOU can access the server. However, if you want to make it avalaible to everyone; you need to Port Forward, which can be complicated; if you want to Port Forward, you can look up on YouTube for "How to Port Forward". Easier; you can use nGrok to make your minecraft server available  to everyone: https://ngrok.com/ . Here is a YouTube tutorial on "How to host a minecraft server from your PC with nGrok": https://www.youtube.com/watch?v=dC-hecmyxr4 . For now, there are not any specific tutorials for this tool, since this project is still at its beginning, and we are working on improving it. But, CassioTDS, the other dev might do a Tutorial about this tool
- on his YouTube channel in the future, so, go subscribe to him, and here is the link to his channel: https://www.youtube.com/channel/UCsGqbyA8Jz5Cv449TJ3ESfw .
+For now, this server hosting tool only hosts a local minecraft server, which means only YOU can access the server. However, if you want to make it avalaible to everyone; you need to Port Forward, which can be complicated; if you want to Port Forward, you can look up on YouTube for "How to Port Forward". Easier; you can use nGrok to make your minecraft server available  to everyone: https://ngrok.com/ . Here is a YouTube tutorial on "How to host a minecraft server from your PC with nGrok": https://www.youtube.com/watch?v=dC-hecmyxr4 . For now, there are not any specific tutorials for this tool, since this project is still at its beginning, and we are working on improving it. But, on the TDS production channel, we might do a Tutorial about this tool on this YouTube channel in the future, so, go subscribe to it to be notified when we upload it, and here is the link to the channel: https://www.youtube.com/channel/UCfa-cxdPLtfV5WdhKCzRqYw .
 
 ## Making a whitelist
 For now, you CANNOT edit your server whitelist from the tool. We plan on making a graphic editor for this, to be way easier. To edit your server whiteList, simply go to your server path, and open the "whitelist.json" folder. If you can't find it, make sure you have run this specific server at least ONCE. Every line on this file is a whitlisted player. For exemple:
@@ -32,4 +31,5 @@ A: To fix this, or to debug this, please open the application again and go to se
 ### Q: "When I launch the program, it says "Smart edge protected your pc" and it won't run. What do I do?"
 A: We are trying to fix this, currently, but please search up "Windows security", go to "Web and browser control", then on "Check for apps and files", press the "Off" checkbox temporarily, or simply click; "View More" and "execute".
 
+## TDS production channel, official YouTube channel: https://www.youtube.com/channel/UCfa-cxdPLtfV5WdhKCzRqYw
 ## Any more questions? Open up an issue on this GitHub page. And we will help you.
