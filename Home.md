@@ -18,7 +18,6 @@ For now, you CANNOT edit your server whitelist from the tool. We plan on making 
 ### whitelist.json
 # SparklingIsGood
 # CassioTDS
-------------------
 This is a whitelist which only lets SparklingIsGood and CassioTDS access the server.
 
 ## Troubleshooting
