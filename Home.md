@@ -3,8 +3,15 @@
 ## How to install
 To install a server on your computer, please select a folder (empty), select your Minecraft version, select if you want a bat file and if so, how much memory you give it. Then, press "Click here to install a server on your computer" and you're all set to go.
 
+##How to Start the server
 To run your server, go to the Server Run tab, and click the "Start Server" button. Then a command prompt should open to launch your Minecraft server;
-it's the server console. To stop the server, just click again on the button, which is now saying "Stop Server". Once clicked the server will save and close itself.
+it's the server console. 
+##How to stop the server
+To stop the server, just click again on the button, which is now saying "Stop Server". Once clicked the server will save and close itself.
+
+##Making the server available for your friends
+For now, this server hosting tool only hosts a local minecraft server, which means only YOU can access the server. if you want to make it avalaible to everyone; you need to Port Forward, which can be complicated; if you want to Port Forward, you can look up on YouTube for "How to Port Forward". Easier; you can use nGrok to make your minecraft server available  to everyone: https://ngrok.com/ . Here is a YouTube tutorial on "How to host a minecraft server from your PC with nGrok": https://www.youtube.com/watch?v=dC-hecmyxr4 . For now, there are not any specific tutorials for this tool, since this project is still at its beginning, and we are working on improving it. But, CassioTDS, the other dev might do a Tutorial about this tool
+ on his YouTube channel in the future, so, go subscribe to him, and here is the link to his channel: https://www.youtube.com/channel/UCsGqbyA8Jz5Cv449TJ3ESfw .
 
 ## Troubleshooting
 ### Q: "A black window opens and closes very fast when I try running the Run.bat file... What do I do?"
