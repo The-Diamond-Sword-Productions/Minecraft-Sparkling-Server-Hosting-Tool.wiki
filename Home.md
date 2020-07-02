@@ -14,13 +14,7 @@ For now, this server hosting tool only hosts a local minecraft server, which mea
  on his YouTube channel in the future, so, go subscribe to him, and here is the link to his channel: https://www.youtube.com/channel/UCsGqbyA8Jz5Cv449TJ3ESfw .
 
 ## Making a whitelist
------------------
 For now, you CANNOT edit your server whitelist from the tool. We plan on making a graphic editor for this, to be way easier. To edit your server whiteList, simply go to your server path, and open the "whitelist.json" folder. If you can't find it, make sure you have run this specific server at least ONCE. Every line on this file is a whitlisted player. For exemple:
-//whitelist.json\\
-SparklingIsGood
-CassioTDS
-------------------
-This is a whitelist which only lets SparklingIsGood and CassioTDS access the server.
 
 ## Troubleshooting
 ### Q: "A black window opens and closes very fast when I try running the Run.bat file... What do I do?"
