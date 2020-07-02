@@ -9,7 +9,7 @@ it's the server console.
 ## How to Stop the server
 To stop the server, just click again on the button, which is now saying "Stop Server". Once clicked the server will save and close itself.
 
-## Making the server available for your friends
+## Making the server available for your friends (to everyone, or make a whitelist if necessary)
 For now, this server hosting tool only hosts a local minecraft server, which means only YOU can access the server. However, if you want to make it avalaible to everyone; you need to Port Forward, which can be complicated; if you want to Port Forward, you can look up on YouTube for "How to Port Forward". Easier; you can use nGrok to make your minecraft server available  to everyone: https://ngrok.com/ . Here is a YouTube tutorial on "How to host a minecraft server from your PC with nGrok": https://www.youtube.com/watch?v=dC-hecmyxr4 . For now, there are not any specific tutorials for this tool, since this project is still at its beginning, and we are working on improving it. But, CassioTDS, the other dev might do a Tutorial about this tool
  on his YouTube channel in the future, so, go subscribe to him, and here is the link to his channel: https://www.youtube.com/channel/UCsGqbyA8Jz5Cv449TJ3ESfw .
 
