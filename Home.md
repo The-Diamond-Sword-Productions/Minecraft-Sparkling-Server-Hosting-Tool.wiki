@@ -6,7 +6,7 @@ To install a server on your computer, please select a folder (empty), select you
 ## How to Start the server
 To run your server, go to the Server Run tab, and click the "Start Server" button. Then a command prompt should open to launch your Minecraft server;
 it's the server console. 
-## How to stop the server
+## How to Stop the server
 To stop the server, just click again on the button, which is now saying "Stop Server". Once clicked the server will save and close itself.
 
 ## Making the server available for your friends
