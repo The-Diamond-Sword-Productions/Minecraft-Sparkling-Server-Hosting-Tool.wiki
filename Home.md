@@ -32,4 +32,4 @@ A: To fix this, or to debug this, please open the application again and go to se
 A: We are trying to fix this, currently, but please search up "Windows security", go to "Web and browser control", then on "Check for apps and files", press the "Off" checkbox temporarily, or simply click; "View More" and "execute".
 
 ## TDS production channel, official YouTube channel: https://www.youtube.com/channel/UCfa-cxdPLtfV5WdhKCzRqYw
-## Any more questions? Open up an issue on this GitHub page. And we will help you.
+## Any more questions? (Please first check www.MSSHT.onthewifi.com/Q&A before opening an issue) Open up an issue on this GitHub page. And we will help you.
