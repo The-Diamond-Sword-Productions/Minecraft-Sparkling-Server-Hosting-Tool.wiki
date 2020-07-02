@@ -15,7 +15,7 @@ For now, this server hosting tool only hosts a local minecraft server, which mea
 
 ## Making a whitelist
 For now, you CANNOT edit your server whitelist from the tool. We plan on making a graphic editor for this, to be way easier. To edit your server whiteList, simply go to your server path, and open the "whitelist.json" folder. If you can't find it, make sure you have run this specific server at least ONCE. Every line on this file is a whitlisted player. For exemple:
-||whitelist.json||
+//whitelist.json\\
 SparklingIsGood
 CassioTDS
 ------------------
