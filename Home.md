@@ -22,6 +22,9 @@ For now, you CANNOT edit your server whitelist from the tool. We plan on making 
 -------------------
 This is a whitelist which only lets SparklingIsGood and CassioTDS access the server.
 
+## Plugins
+For now, plugins can't be installed from the tool. You need to go in your server file, go to plugins, and here you will be able to drag and drop plugins in here.
+
 ## Troubleshooting
 ### Q: "A black window opens and closes very fast when I try running the Run.bat file... What do I do?"
 A: To fix this, or to debug this, please open the application again and go to settings, go to the "Debug" section, and check the "pause on exception" checkbox. Then remove all the contents from your folder and reinstall it.
