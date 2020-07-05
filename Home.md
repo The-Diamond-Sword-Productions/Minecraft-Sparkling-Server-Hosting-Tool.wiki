@@ -13,13 +13,14 @@ To stop the server, just click again on the button, which is now saying "Stop Se
 For now, this server hosting tool only hosts a local minecraft server, which means only YOU can access the server. However, if you want to make it avalaible to everyone; you need to Port Forward, which can be complicated; if you want to Port Forward, you can look up on YouTube for "How to Port Forward". Easier; you can use nGrok to make your minecraft server available  to everyone: https://ngrok.com/ . Here is a YouTube tutorial on "How to host a minecraft server from your PC with nGrok": https://www.youtube.com/watch?v=dC-hecmyxr4 . For now, there are not any specific tutorials for this tool, since this project is still at its beginning, and we are working on improving it. But, on the TDS production channel, we might do a Tutorial about this tool on this YouTube channel in the future, so, go subscribe to it to be notified when we upload it, and here is the link to the channel: https://www.youtube.com/channel/UCfa-cxdPLtfV5WdhKCzRqYw .
 
 ## Making a whitelist
-For now, you CANNOT edit your server whitelist from the tool. We plan on making a graphic editor for this, to be way easier. To edit your server whiteList, simply go to your server path, and open the "whitelist.json" folder. If you can't find it, make sure you have run this specific server at least ONCE. Every line on this file is a whitlisted player. For exemple:
+To edit your server whiteList, simply go to the Server Options tab, and click on the Open Whitelist button. Every line on this file is a whitlisted player. For exemple:
 ### whitelist.json
 -------------------
 ### SparklingIsGood
 ### CassioTDS
 -------------------
 This is a whitelist which only lets SparklingIsGood and CassioTDS access the server. **Make sure to whitelist yourself**
+To add someone to your whitelist, enter his name in the text box and click on add. To delete someone from your whitelist, sélect him and click on delete. Make sure you save the whitelist by clicking on the Save button.
 
 ## Plugins
 Click on the "Open Server Plugins File" button, and drag and drop your plugins in there. **Make sure your server is a Spigot server to install plugins**
